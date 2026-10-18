@@ -2,7 +2,7 @@
 
 **Autor:** Viktor Vlček  
 **Rok:** 2026  
-**Škola:** VOŠ SPŠ Varnsdorf
+**Škola:** VOŠ, SPŠ a SOŠ Varnsdorf
 **Licence:** MIT License 
 
 ## Popis projektu
