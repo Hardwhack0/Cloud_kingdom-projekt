@@ -1,1 +1,23 @@
+# Godot 4+
+src/.godot/
+.godot/
 
+# Godot 3
+src/.import/
+.import/
+src/export.cfg
+src/export_presets.cfg
+
+# Mono / C#
+src/.mono/
+.mono/
+src/data_*/
+data_*/
+src/mono_crash.*.json
+
+# Buildy a systémové soubory
+builds/
+*.translation
+.DS_Store
+Thumbs.db
+desktop.ini
