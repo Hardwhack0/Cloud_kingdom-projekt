@@ -21,7 +21,7 @@ Ztratil se magický krystal, který drží Království v oblacích pohromadě! 
 - **Zvuk a hudba:** Chiptune soundtrack inspirovaný érou SNES/Sega Genesis. Rychlá, veselá hudba pro první úrovně, která postupně ztemní v jeskyních a vyvrcholí epickým retro motivem při souboji s bossem. Zvukové efekty budou obsahovat uspokojivé cinknutí při sběru mincí a bop při odrazu od nepřítele.
 
 ## Chystané použité technologie
-- **Herní engine:** Godot Engine 4.x (Tvorba logiky, fyziky, UI a sestavení hry).
+- **Herní engine:** Godot Engine 4 (Tvorba logiky, fyziky, UI a sestavení hry).
 - **Programovací jazyk:** GDScript.
 - **Tvorba grafiky:** Aseprite (Pro pixel art a animace).
 - **Tvorba zvuků/hudby:** Bfxr nebo sfxr pro generování retro zvukových efektů, BeepBox/Bosca Ceoil pro chiptune hudbu.
